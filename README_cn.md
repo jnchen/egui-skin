@@ -6,7 +6,7 @@
 
 一套样式契约，四种设计语言（TDesign、Ant Design、Arco Design、shadcn），浅色与深色，共八套主题，可在运行时热切换。没有 WebView，没有 Electron，也没有 Web 运行时。
 
-MIT OR Apache-2.0。
+Apache-2.0。
 
 ## 为什么做这个
 
@@ -239,7 +239,4 @@ cargo clippy --all-targets -- -D warnings
 
 ## 许可证
 
-可任选其一：
-
-- Apache License, Version 2.0（[LICENSE-APACHE](LICENSE-APACHE)）
-- MIT license（[LICENSE-MIT](LICENSE-MIT)）
+基于 Apache License, Version 2.0（[LICENSE-APACHE](LICENSE-APACHE)）授权。

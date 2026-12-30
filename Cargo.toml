@@ -1,9 +1,9 @@
 [package]
 name = "egui-skin"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.85"
-license = "MIT OR Apache-2.0"
+license = "Apache-2.0"
 description = "A pure-Rust design system and UI component library for egui, modeled after QSkin: one style contract, four design languages, light and dark."
 repository = "https://github.com/jnchen/egui-skin"
 readme = "README.md"

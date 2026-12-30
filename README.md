@@ -6,7 +6,7 @@ Pure-Rust design system and UI component library for [`egui`](https://github.com
 
 One style contract, four design languages (TDesign, Ant Design, Arco Design, shadcn), light and dark — eight themes, hot-switchable at runtime. No WebView, no Electron, no web runtime.
 
-MIT OR Apache-2.0.
+Apache-2.0.
 
 ## Why
 
@@ -239,9 +239,4 @@ cargo clippy --all-targets -- -D warnings
 
 ## License
 
-Licensed under either of
-
-- Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE))
-- MIT license ([LICENSE-MIT](LICENSE-MIT))
-
-at your option.
+Licensed under the Apache License, Version 2.0 ([LICENSE-APACHE](LICENSE-APACHE)).
